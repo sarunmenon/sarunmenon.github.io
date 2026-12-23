@@ -44,7 +44,7 @@
         <p class="meta">Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Garmin Personal API · FIT SDK</p>
         <p>A personal analytics platform over my own Garmin data. Garmin Connect tells you what happened; this is built to tell me <strong>how one run compares with another</strong>: pace, heart rate and cadence aligned on distance, not on a calendar.</p>
         <p>The part worth talking about is the boundary. <strong>Every number is computed by SQL and Pandas.</strong> The LLM never calculates; it chooses a typed tool, reads the result, and explains it. When the data cannot answer the question, it refuses instead of inventing a plausible figure.</p>
-        <p>Around that sits a 50-case golden set (groundedness, tool selection, refusal on unknowns), written before the scoring code so the tests couldn't be fitted to the implementation. It runs in CI, and a deliberate prompt regression is how I know it still works.</p>
+        <p>Around that will sit a 50-case golden set (groundedness, tool selection, refusal on unknowns), written before the scoring code so the tests can't be fitted to the implementation. It runs in CI, and a deliberate prompt regression is how I'll know it still works. That harness is the next milestone, and it is the part I care most about getting right.</p>
         <div class="tags"><span>LLM tool calling</span><span>eval harness</span><span>deterministic analytics</span><span>FastAPI</span><span>FIT SDK</span></div>
       </div>
     </div>
